@@ -1,6 +1,4 @@
-Welcome to the Open5GS-API wiki!
-
-This package provides a Python API for interacting with Open5GS and UERANSIM components.
+Welcome to the Open5GS-API wiki! This package provides a Python API for interacting with Open5GS and UERANSIM components.
 
 ## Usage
 
